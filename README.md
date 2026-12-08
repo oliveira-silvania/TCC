@@ -110,6 +110,6 @@ O **painel de BI interativo** permite a exploração visual e estatística da pr
 
 O TCC completo está disponível em:
 
-🔗 **[Acessar TCC Final (PDF)](COLOQUE_AQUI_O_LINK_QUANDO_PUBLICAR)**
+🔗 **[Acessar TCC Final (PDF)](https://repositorio.pucgoias.edu.br/jspui/handle/123456789/10280)**
 
 ---
